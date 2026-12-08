@@ -5,3 +5,6 @@ vendor/bundle
 site/
 
 .cache/
+
+# MkDocs hook bytecode
+__pycache__/
