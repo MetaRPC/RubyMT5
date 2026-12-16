@@ -9,6 +9,8 @@
 
 **Test a connected demo terminal.** [Read the account summary with Ruby over REST](https://mrpc.pro/sdks/ruby?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubymt5_en&platform=mt5#request). Select **MT5** and use your existing terminal ID and API key on the server. [Compare broker server latency](https://mrpc.pro/broker-ping?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubymt5_en) from Germany and Singapore.
 
+[Check five sample quotes in Ruby](https://godbolt.org/clientstate/eyJzZXNzaW9ucyI6W3siaWQiOjEsImxhbmd1YWdlIjoicnVieSIsInNvdXJjZSI6IiMgTWV0YVJQQyB8IFN5bnRoZXRpYyBxdW90ZXMgaW4gaW50ZWdlciBwb2ludHMsIHRpbWVzIGluIG1zLiBObyBhY2NvdW50IG5lZWRlZC5cbmRlZiBjaGVjayhiaWQsIGFzaywgYWdlX21zKVxuICByZXR1cm4gJ2Z1dHVyZScgaWYgYWdlX21zIDwgMFxuICByZXR1cm4gJ3N0YWxlJyBpZiBhZ2VfbXMgPiAyMDAwXG4gIHJldHVybiAnY3Jvc3NlZCcgaWYgYXNrIDwgYmlkXG5cbiAgXCJzcHJlYWQ9I3thc2sgLSBiaWR9XCJcbmVuZFxuXG5bXG4gIFsxMDg0MjAsIDEwODQzMiwgOTgwMF0sIFsxMDg0MjAsIDEwODQzMiwgNzk5OV0sXG4gIFsxMDg0MzIsIDEwODQyMCwgOTkwMF0sIFsxMDg0MjAsIDEwODQzMiwgMTAwMDFdLFxuICBbMTA4NDIwLCAxMDg0MjAsIDgwMDBdXG5dLmVhY2ggZG8gfGJpZCwgYXNrLCB0aW1lfFxuICBwdXRzIGNoZWNrKGJpZCwgYXNrLCAxMDAwMCAtIHRpbWUpXG5lbmRcbiIsImV4ZWN1dG9ycyI6W3siY29tcGlsZXIiOnsiaWQiOiJydWJ5MzM0IiwibGlicyI6W10sIm9wdGlvbnMiOiIifSwic3RkaW4iOiIiLCJhcmd1bWVudHMiOiIifV19XX0=) in Compiler Explorer. See how a stale MT5 tick differs from a crossed quote. Use synthetic data only. [Local code and 16 language guides](https://github.com/MetaRPC/MetaRPC/tree/main/quote-check).
+
 <details>
 <summary>Read-only guide in 16 languages</summary>
 
