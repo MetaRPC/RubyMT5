@@ -7,7 +7,7 @@
 
 📄 **Full Documentation**: [https://metarpc.github.io/RubyMT5/](https://metarpc.github.io/RubyMT5/)
 
-**Test a connected demo terminal.** [Read the account summary with Ruby over REST](https://mrpc.pro/sdks/ruby?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubymt5_en&platform=mt5#request). Select **MT5** and use your existing terminal ID and API key on the server. [Compare broker server latency](https://mrpc.pro/broker-ping?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubymt5_en) from Germany and Singapore.
+**Test a connected demo terminal.** [Read the account summary with Ruby over REST](https://mrpc.pro/sdks/ruby?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubymt5_en&platform=mt5#request). [Preview the Ruby REST request](https://livecodes.io/?mode=result&config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&htmlAttrs=data-lab%3D%22mt5--ruby%22) without credentials, or run it on your server with your API key and MT5 terminal ID. [Compare broker server latency](https://mrpc.pro/broker-ping?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubymt5_en) from Germany and Singapore.
 
 [Check five sample quotes in Ruby](https://godbolt.org/clientstate/eyJzZXNzaW9ucyI6W3siaWQiOjEsImxhbmd1YWdlIjoicnVieSIsInNvdXJjZSI6IiMgTWV0YVJQQyB8IFN5bnRoZXRpYyBxdW90ZXMgaW4gaW50ZWdlciBwb2ludHMsIHRpbWVzIGluIG1zLiBObyBhY2NvdW50IG5lZWRlZC5cbmRlZiBjaGVjayhiaWQsIGFzaywgYWdlX21zKVxuICByZXR1cm4gJ2Z1dHVyZScgaWYgYWdlX21zIDwgMFxuICByZXR1cm4gJ3N0YWxlJyBpZiBhZ2VfbXMgPiAyMDAwXG4gIHJldHVybiAnY3Jvc3NlZCcgaWYgYXNrIDwgYmlkXG5cbiAgXCJzcHJlYWQ9I3thc2sgLSBiaWR9XCJcbmVuZFxuXG5bXG4gIFsxMDg0MjAsIDEwODQzMiwgOTgwMF0sIFsxMDg0MjAsIDEwODQzMiwgNzk5OV0sXG4gIFsxMDg0MzIsIDEwODQyMCwgOTkwMF0sIFsxMDg0MjAsIDEwODQzMiwgMTAwMDFdLFxuICBbMTA4NDIwLCAxMDg0MjAsIDgwMDBdXG5dLmVhY2ggZG8gfGJpZCwgYXNrLCB0aW1lfFxuICBwdXRzIGNoZWNrKGJpZCwgYXNrLCAxMDAwMCAtIHRpbWUpXG5lbmRcbiIsImV4ZWN1dG9ycyI6W3siY29tcGlsZXIiOnsiaWQiOiJydWJ5MzM0IiwibGlicyI6W10sIm9wdGlvbnMiOiIifSwic3RkaW4iOiIiLCJhcmd1bWVudHMiOiIifV19XX0=) in Compiler Explorer. See how a stale MT5 tick differs from a crossed quote. Use synthetic data only. [Local code and 16 language guides](https://github.com/MetaRPC/MetaRPC/tree/main/quote-check).
 
@@ -109,7 +109,7 @@ bundle exec ruby examples/quickstart.rb
 
 Connecting to MetaRPC production endpoints (`mt5.mrpc.pro:443`) requires an API key:
 
-1. **Sign Up**: Create an account for free at [https://mrpc.pro/signup](https://mrpc.pro/signup).
+1. **Sign Up**: Create an account for free at [https://mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_readme_signup&utm_content=rubymt5_en).
 2. **Copy your key**: It's **provisioned automatically** — nothing to generate. Open the [MT5 Client API Explorer](https://mrpc.pro/explorer/mt5-client) (or the [Portal](https://mrpc.pro/my)) and copy the key shown at the top. For a keyless first look you can also pass the literal value `"TRIAL"`.
 3. **Use it**: Pass the key to `MT5Sugar.create("mt5.mrpc.pro", 443, api_key: ...)`, or set the `MRPC_API_KEY` environment variable.
 
