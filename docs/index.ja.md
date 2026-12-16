@@ -26,6 +26,8 @@ hide:
 
 > このページは日本語です。リンク先のSDKガイドとリファレンスは現在英語です。未翻訳のページには、その旨と英語の原文へのリンクを表示します。
 
+[RESTでMT5の口座情報を取得する](https://mrpc.pro/sdks/ruby?lang=ja&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=rubymt5_ja&platform=mt5#request)
+
 <div class="hx-wrap" markdown="0">
 <div class="hx-hero">
 <p class="hx-sub">gRPCでMetaTrader 5に接続するRubyクライアント。口座情報や相場データの取得から、アプリで制御する取引リクエストまで。</p>

@@ -26,6 +26,8 @@ hide:
 
 > Esta página está em português. Os guias e as referências do SDK acessíveis pelos links ainda estão em inglês; as páginas sem tradução informam isso e indicam o original.
 
+[Consultar o resumo da conta MT5 via REST](https://mrpc.pro/sdks/ruby?lang=pt&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=rubymt5_pt&platform=mt5#request)
+
 <div class="hx-wrap" markdown="0">
 <div class="hx-hero">
 <p class="hx-sub">Cliente Ruby para MetaTrader 5 via gRPC: conexão, dados da conta, cotações e solicitações de negociação controladas pela sua aplicação.</p>

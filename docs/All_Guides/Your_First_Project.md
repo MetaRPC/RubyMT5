@@ -41,7 +41,7 @@ mt5.quick_connect(
 puts "connected? #{mt5.connected?}"
 ```
 
-> Need the `MRPC_API_KEY`? Register at [https://mrpc.pro/signup](https://mrpc.pro/signup) — your key is provisioned automatically and shown in the [MT5 Client API Explorer](https://mrpc.pro/explorer/mt5-client) (*Copy key*). See [Getting Started → API Key](./GETTING_STARTED.md). (Or pass `"TRIAL"` for keyless access while testing.)
+> Need the `MRPC_API_KEY`? Register at [https://mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_signup&utm_content=rubymt5_en) — your key is provisioned automatically and shown in the [MT5 Client API Explorer](https://mrpc.pro/explorer/mt5-client) (*Copy key*). See [Getting Started → API Key](./GETTING_STARTED.md). (Or pass `"TRIAL"` for keyless access while testing.)
 
 ---
 
