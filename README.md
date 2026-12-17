@@ -77,6 +77,8 @@ See the [full docs](https://metarpc.github.io/RubyMT5/) for every method, and th
 
 ## 🏃 How to Run Examples
 
+**Why does copying 0.03 lots at 1.5× fail on a 0.01 step?** Run a Ruby check without credentials or orders. [English](docs/All_Guides/SDK_Ecosystem.md) · [Español](docs/All_Guides/SDK_Ecosystem.es.md) · [日本語](docs/All_Guides/SDK_Ecosystem.ja.md) · [Português do Brasil](docs/All_Guides/SDK_Ecosystem.pt-BR.md)
+
 Clone the repository, install, and run. The quickstart connects to a **demo account**, so it needs an
 API key **and** a login / password / server:
 
